@@ -1,0 +1,6 @@
+venv/
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+# Originele CV met contactgegevens, nooit uploaden
+prive/

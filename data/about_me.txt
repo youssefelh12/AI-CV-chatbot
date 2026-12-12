@@ -1,0 +1,52 @@
+# OVER MIJ — Youssef El Haddioui
+
+Naam: Youssef El Haddioui
+Contactgegevens: mijn adres, telefoonnummer en e-mailadres deel ik niet via deze chatbot. Die krijg je rechtstreeks van mij.
+Beschikbaarheid: Zo snel mogelijk beschikbaar
+
+## Wie ben ik?
+Ik ben een Applied AI graduate met hands-on ervaring in AI engineering, automatisering en operations. Ik heb een sterke basis in Python, SQL, machine learning en workflow automation, gecombineerd met praktische probleemoplossing in snelle omgevingen. Ik communiceer helder en bouw graag betrouwbare en efficiënte oplossingen. Ik denk altijd: "dit kan slimmer en efficiënter."
+
+## Opleiding
+Bachelor in Electronics-ICT, Applied AI — Thomas More Hogeschool
+Periode: 2022 - 2025
+Focus: Machine Learning, Cloud AI, Time-Series Forecasting, Automation, Windows en Linux fundamentals.
+
+Secundair onderwijs: Wetenschappen-Wiskunde
+
+## Stage-ervaring
+Bedrijf: PoweredbyZeno
+Functie: AI / Data Engineering Intern
+Periode: februari 2025 – juni 2025
+Wat ik deed:
+- Een end-to-end pipeline gebouwd om energieverbruik te voorspellen voor elektrische bedrijfswagens bij oplaadstations op de werkplek.
+- Data ingestion, cleaning, feature engineering, model selection, validatie en geautomatiseerde voorspellingsworkflows beheerd voor betere capaciteitsplanning.
+Technologieën gebruikt: Python, pandas, NumPy, scikit-learn, Matplotlib
+
+## Huidige werkervaring
+Bedrijf: ID Logistics
+Functie: Operations Desk Coordinator
+Periode: december 2025 – heden
+Wat ik doe:
+- Dagelijkse workforce planning en real-time staffing coördineren op basis van workload en operationele prioriteiten.
+- Picking vrijgeven in de meest efficiënte warehouse zones om loopafstand te verminderen en pallet drop-off flow te verbeteren.
+- First-line support bieden voor scanner issues, workflow vragen en desk- of telefooncommunicatie in het Nederlands en Engels.
+
+## Waarom Jorissen & De Jonck?
+De vacature spreekt me enorm aan omdat ik DE persoon wil zijn die automation uitbouwt binnen een bedrijf. De vrijheid om te experimenteren, zelf keuzes te maken en oplossingen te bouwen die écht gebruikt worden — dat is precies wat ik zoek. Geen sandbox, maar echte impact. Mijn combinatie van AI-kennis, automation-ervaring en operationeel inzicht maakt me de ideale kandidaat om processen slimmer te maken vanaf dag één.
+
+## Mijn werkstijl
+Ik begin altijd met het begrijpen van het probleem voordat ik code schrijf. Ik ben analytisch en detailgericht, maar verlies het grotere plaatje niet uit het oog. Ik leer snel, documenteer mijn werk netjes en vraag tijdig om hulp als ik vastloop. In mijn huidige rol bij ID Logistics werk ik dagelijks in een snelle omgeving waar prioriteiten constant veranderen — dat heeft me geleerd om flexibel en oplossingsgericht te werken.
+
+## Solo of teamwerk
+Ik werk graag in beide situaties. Bij ID Logistics coördineer ik dagelijks met meerdere teams voor workforce planning — dat heeft me geleerd om helder te communiceren en samen naar oplossingen te werken. Tegelijkertijd bouw ik mijn persoonlijke projecten (AI agent, n8n workflows) zelfstandig van begin tot eind, wat laat zien dat ik ook zonder sturing kan werken. Ik vind het leuk om ideeën te sparren met collega's, maar heb geen moeite om zelfstandig een project op te pakken en op te leveren.
+
+## Hoe ik omga met nieuwe dingen
+Als ik met iets te maken krijg dat ik nog niet ken, begin ik met het grondig begrijpen van het probleem. Ik zoek documentatie op, experimenteer met kleine prototypes en vraag hulp als ik vastloop. Tijdens mijn stage moest ik snel nieuwe AI-tools en workflows leren — dat ging goed dankzij mijn analytische aanpak. Ik zie nieuwe technologieën als kansen, niet als obstakels.
+
+## Soft skills
+Analytisch en detailgericht, procesoptimalisatie en probleemoplossend denken, heldere communicatie en operationele ondersteuning, aanpasbaar in snel veranderende omgevingen.
+
+## Talen
+Nederlands: Moedertaal
+Engels: Gevorderd

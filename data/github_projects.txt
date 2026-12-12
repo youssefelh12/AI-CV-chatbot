@@ -1,0 +1,99 @@
+# MIJN PROJECTEN & TECHNISCHE SKILLS — Youssef El Haddioui
+
+## Project 1: Energy Consumption Prediction Pipeline (Stage — PoweredbyZeno)
+Type: Stage project
+Periode: februari 2025 – juni 2025
+Beschrijving: Een end-to-end machine learning pipeline gebouwd om energieverbruik te voorspellen voor elektrische bedrijfswagens bij oplaadstations op de werkplek. Het doel was betere capaciteitsplanning mogelijk te maken.
+Technologieën: Python, pandas, NumPy, scikit-learn, Matplotlib
+Wat ik bouwde:
+- Data ingestion pipeline voor het ophalen en verwerken van ruwe laaddata
+- Data cleaning en feature engineering om bruikbare variabelen te creëren
+- Meerdere modellen getraind, vergeleken en gevalideerd
+- Geautomatiseerde voorspellingsworkflows opgezet
+Resultaat: Betere capaciteitsplanning voor het opladen van elektrische bedrijfswagens, waardoor overbelasting van laadstations voorkomen werd.
+
+## Project 2: Job Matching Automation
+Type: Persoonlijk project
+Beschrijving: Een n8n en NLP workflow ontworpen die CV's en vacatureteksten parsed, meerdere rollen vergelijkt en gerankte compatibility scores genereert.
+Technologieën: n8n, NLP, JSON, REST APIs
+Wat ik bouwde:
+- Parsing logica voor CV's en job descriptions
+- Matching algoritme gebaseerd op skills, ervaring en requirement similarity
+- Geautomatiseerde ranking van kandidaat-vacature matches
+Waarom ik het bouwde: Om te laten zien hoe AI en automation het recruitmentproces slimmer en sneller kunnen maken.
+
+## Project 3: Booking System Automation
+Type: Persoonlijk project
+Beschrijving: Een n8n workflow gebouwd die agenda-beschikbaarheid checkt, afspraken boekt en automatisch zowel klant als medewerker mailt om dubbele boekingen te voorkomen.
+Technologieën: n8n, REST APIs, calendar integration, email automation
+Wat ik bouwde:
+- Automatische beschikbaarheidcheck via calendar API
+- Booking logica met conflict detection
+- Automatische email notificaties naar beide partijen
+Waarom ik het bouwde: Om een veelvoorkomend operationeel probleem (dubbele boekingen) volledig te automatiseren.
+
+## Project 4: Facial Recognition met OpenCV
+Type: Academisch project
+Beschrijving: Een facial recognition model ontworpen en geëvalueerd, inclusief data collection, preprocessing, train-test split setup en performance evaluatie.
+Technologieën: Python, OpenCV, Machine Learning
+Wat ik bouwde:
+- Data collection en preprocessing pipeline
+- Facial recognition model met train-test split
+- Performance evaluatie en optimalisatie
+
+## Project 5: New York Housing Price Prediction
+Type: Academisch project
+Beschrijving: Een housing price prediction model gecreëerd met data cleaning, feature engineering en model comparison om nauwkeurigheid te maximaliseren.
+Technologieën: Python, pandas, scikit-learn, Matplotlib
+Wat ik bouwde:
+- Data cleaning pipeline voor messy housing data
+- Feature engineering voor betere voorspelkracht
+- Vergelijking van meerdere ML-modellen om het beste model te selecteren
+
+## Project 6: Personal AI Agent (lopend project)
+Type: Persoonlijk project
+Periode: 2026 – heden (in ontwikkeling)
+Beschrijving: Een persoonlijke AI-agent die als intelligente assistent fungeert en mijn vragen kan beantwoorden door gebruik te maken van verschillende tools, RAG en geheugen. De agent kan contextueel redeneren, informatie ophalen uit eigen documenten en eerder gevoerde gesprekken onthouden voor betere follow-up antwoorden.
+Technologieën: Python, OpenAI API, LangChain, RAG, vector databases, tool calling, memory management
+Wat ik bouw:
+- Tool-calling architectuur waarmee de agent zelfstandig kiest welke tool hij inzet (zoeken, berekenen, documenten raadplegen)
+- RAG-systeem dat persoonlijke documenten en kennisbronnen doorzoekt om vragen accuraat te beantwoorden
+- Persistent memory zodat de agent context onthoudt over meerdere gesprekken heen
+- Modulaire opzet zodat nieuwe tools en databronnen eenvoudig toegevoegd kunnen worden
+Waarom ik dit bouw: Om mijn kennis van LLMs, agents en RAG in de praktijk te brengen en een tool te bouwen die ik dagelijks zelf gebruik. Dit project toont aan dat ik niet alleen AI-concepten begrijp, maar ze ook zelfstandig kan implementeren in een werkend systeem.
+Status: Actief in ontwikkeling — kernfunctionaliteit (tool calling, RAG, memory) werkt, wordt continu uitgebreid met nieuwe tools en verbeteringen.
+
+## Mijn technische skills
+
+### Python
+- Libraries: pandas, NumPy, scikit-learn, Matplotlib, LangChain, OpenAI SDK
+- Niveau: Gevorderd
+- Wat ik ermee bouw: data pipelines, ML modellen, automatisering scripts, API integraties, AI agents
+
+### AI & Machine Learning
+- Technieken: Machine Learning, Computer Vision, LLMs, Prompt Engineering, RAG, AI Agents, Tool Calling, Memory Management
+- Wat ik ermee deed: energy consumption prediction, facial recognition, housing price prediction, job matching met NLP, personal AI agent met RAG en tools
+
+### API's & Automatisering
+- Gewerkt met REST APIs: ja
+- Data formats: JSON, XML
+- Automation tools: n8n (workflow automation platform)
+- Ervaring met ETL processen
+
+### Databases & Data
+- SQL: gevorderd
+- ETL: data ingestion, cleaning, transformatie pipelines
+- Visualisatie: Power BI, Matplotlib
+
+### Programmeren
+- Python (primair), SQL, C#, DotNet, HTML, CSS, JavaScript
+
+### DevOps & Cloud
+- Git: versiebeheer voor projecten
+- Docker: containerisatie
+- Cloud: AWS, Azure
+- OS: Windows en Linux fundamentals
+
+### Overige tools
+- n8n: workflow automation
+- Power BI: data visualisatie en rapportage

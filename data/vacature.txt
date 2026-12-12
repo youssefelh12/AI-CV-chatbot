@@ -1,0 +1,48 @@
+# VACATURE — Junior Automation Specialist bij Jorissen & De Jonck
+
+## Over de vacature
+Gezocht: Junior Automation Specialist
+Bedrijf: Jorissen & De Jonck
+Contact: lisa@jorissendejonck.be
+
+Jorissen & De Jonck zoekt geen klassieke IT'er. Ze zoeken iemand die dingen bouwt. Automatisaties. AI flows. Iemand die al met Python heeft gespeeld, een script heeft gebouwd of API's heeft gebruikt.
+Bij Jorissen & De Jonck zijn ze elke dag bezig met één ding: slimmer werken.
+
+## Wat je hier doet
+- Systemen laten praten via API's
+- Automatisaties bouwen die manueel werk elimineren
+- Werken met Python, JSON, SQL
+- Experimenteren met AI (LLM's, agents, workflows)
+- Interne processen slimmer maken
+Alles wat je bouwt wordt effectief gebruikt. Geen sandbox.
+
+## Waarom deze rol anders is
+- Jij wordt DE persoon die automation uitbouwt binnen het bedrijf
+- Je krijgt veel vrijheid om te experimenteren en keuzes te maken
+- Je hebt direct impact op hoe het bedrijf werkt en groeit
+
+## Wie ze zoeken
+- Junior / schoolverlater of self-taught
+- Iemand die al iets heeft gebouwd (script, tool, AI)
+- Iemand die speelt met Python, API's of automation
+- Iemand die denkt: "dit kan efficiënter"
+
+## Pluspunten (geen must)
+- Zapier / Make / n8n
+- SQL / JSON
+- AI / LLM / RAG
+- GitHub / side projects
+
+## Wat je krijgt
+- Vrijheid + verantwoordelijkheid
+- Werken met AI en nieuwe tech
+- Jong team + impact vanaf dag 1
+
+## Waarom Youssef perfect matcht met deze vacature
+- Youssef heeft een Bachelor in Applied AI en werkt dagelijks met Python, SQL, API's en automation — precies wat ze zoeken.
+- Hij heeft n8n workflows gebouwd (Job Matching Automation, Booking System) — n8n staat letterlijk als pluspunt in de vacature.
+- Hij werkt met LLMs, RAG en AI agents in zijn personal AI agent project — dit sluit aan op "experimenteren met AI (LLM's, agents, workflows)".
+- Zijn stage bij PoweredbyZeno was een volledig end-to-end AI/data project — hij bouwt dingen die echt werken, geen sandbox.
+- Hij denkt vanuit "dit kan efficiënter" — in zijn huidige rol bij ID Logistics optimaliseert hij dagelijks warehouse processen.
+- Hij heeft side projects op GitHub die laten zien dat hij uit eigen initiatief bouwt.
+- Hij is junior/schoolverlater met hands-on ervaring — exact het profiel dat ze beschrijven.
